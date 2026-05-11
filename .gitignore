@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+bin/
+obj/
+Debug/
+Release/
+
+# ASP.NET temporary files
+Temporary ASP.NET Files/
+
+# NuGet packages
+packages/
+
+# Logs
+*.log
+
+# Database files
+*.mdf
+*.ldf
+
+# IIS Express
+.iis/
+
+# OS files
+.DS_Store
+Thumbs.db
